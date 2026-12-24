@@ -287,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/ZeeshanKhan-07/DSA-LeetCode/tree/master/0066-plus-one) |
+| [0319-bulb-switcher](https://github.com/ZeeshanKhan-07/DSA-LeetCode/tree/master/0319-bulb-switcher) |
 | [0382-linked-list-random-node](https://github.com/ZeeshanKhan-07/DSA-LeetCode/tree/master/0382-linked-list-random-node) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ZeeshanKhan-07/DSA-LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ZeeshanKhan-07/DSA-LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -719,4 +720,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/ZeeshanKhan-07/DSA-LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ZeeshanKhan-07/DSA-LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
